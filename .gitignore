@@ -1,0 +1,7 @@
+node_modules
+dist
+.gemini
+.agents
+*.log
+git_path.txt
+repo_url.txt
